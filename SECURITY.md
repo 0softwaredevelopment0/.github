@@ -25,7 +25,7 @@ Use any of the private channels below:
 |---|---|
 | GitHub private vulnerability reporting (preferred) | Go to the affected repository → **Security** tab → **Report a vulnerability** |
 | Email | dan.al.zhu@gmail.com |
-| Discord | Direct message: **@rizer_001** **OR** Open a ticket in the **#private-tickets** channel: https://discord.com/invite/ASfVV3gCcM |
+| Discord | Direct message: **@rizer_001** or open a ticket in the **#private-tickets** channel: https://discord.com/invite/ASfVV3gCcM |
 | Telegram | Direct message: https://t.me/rizer001 |
 
 ### What to include
