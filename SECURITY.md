@@ -24,8 +24,9 @@ Security updates are provided for the **latest release** of each project.
 
 If you discover a security vulnerability, please report it **privately** via one of the following methods:
 
-### Option 1: Discord (Preferred)
+### Option 1: Discord/Telegram (Preferred)
 
+Telegram DM: [Telegram](https://t.me/rizer001)
 Discord DM: **@rizer001_dm**.
 Discord Server: **https://dsc.gg/softwaredev**, use the **#private-tickets** channel.
 
