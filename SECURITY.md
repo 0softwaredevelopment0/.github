@@ -1,6 +1,6 @@
 # Security Policy
 
-**Organization:** 0softwaredevelopment0 (https://github.com/0softwaredevelopment0)  
+**Organization:** Software Development (https://github.com/0softwaredevelopment0)  
 **Maintainer:** rizer001  
 **Applies to:** all repositories, members, and contributors of the organization
 
