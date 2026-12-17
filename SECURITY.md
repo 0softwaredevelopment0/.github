@@ -1,7 +1,7 @@
 # Security Policy
 
 **Organization:** Software Development (https://github.com/0softwaredevelopment0)  
-**Maintainer:** rizer001  
+**Owner:** rizer001  
 **Applies to:** all repositories, members, and contributors of the organization
 
 ## 1. Purpose and Scope
