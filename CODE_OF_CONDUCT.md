@@ -39,7 +39,11 @@ This Code of Conduct applies within all community spaces, and also applies when 
 
 ## Enforcement
 
-Instances of abusive, harassing, or otherwise unacceptable behavior may be reported to the organization owner at **@rizer_001** (Discord DM).
+Instances of abusive, harassing, or otherwise unacceptable behavior may be reported to the organization owner to:
+1. **Telegram DM:** [Telegram](https://t.me/rizer001)
+2. **Discord DM:** **@rizer_001**
+3. **Discord Server:** [Discord server](https://dsc.gg/softwaredev)
+*Report in Discord Server to #private-tickets channel, don't make it public in forums.*
 
 All complaints will be reviewed and investigated promptly and fairly.
 
