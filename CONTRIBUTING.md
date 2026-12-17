@@ -1,6 +1,6 @@
-# Contributing to Software Development (https://github.com/0softwaredevelopment0)
+# Contributing to Software Development
 
-Thank you for your interest in contributing! This document describes how to contribute to any repository in the [0softwaredevelopment0](https://github.com/0softwaredevelopment0) organization. It applies to code, documentation, translations, bug reports, and ideas.
+Thank you for your interest in contributing! This document describes how to contribute to any repository in the [Software Development](https://github.com/0softwaredevelopment0) organization. It applies to code, documentation, translations, bug reports, and ideas.
 
 Individual repositories may add their own `CONTRIBUTING.md` with extra, project-specific rules. Where the two differ, the repository's own file wins.
 
