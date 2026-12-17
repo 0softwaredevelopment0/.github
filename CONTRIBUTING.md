@@ -184,7 +184,8 @@ By submitting a contribution, you agree that your work will be licensed under th
 ## Still Stuck?
 
 - **Discussions:** [0softwaredevelopment0 Discussions](https://github.com/0softwaredevelopment0/.github/discussions)
-- **Discord:** [Join our server](https://dsc.gg/softwaredev)
-- **Email:** [dan.al.zhu@gmail.com](mailto:dan.al.zhu@gmail.com)
+- **Discord Server:** [Join our server](https://dsc.gg/softwaredev)
+- **Discord DM:** **@rizer_001**
+- **Telegram DM:** [Telegram](https://t.me/rizer001)
 
 Thank you for helping make the 0softwaredevelopment0 projects better!
