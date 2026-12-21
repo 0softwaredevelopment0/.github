@@ -1,4 +1,4 @@
-# .github
+# Repository .github
 
 Organization-wide configuration and community health files for **[0softwaredevelopment0](https://github.com/0softwaredevelopment0)**.
 
