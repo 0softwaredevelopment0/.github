@@ -27,7 +27,7 @@ If you discover a security vulnerability, please report it **privately** via one
 ### Option 1: Discord (Preferred)
 
 Discord DM: **@rizer001_dm**.
-Discord Server: **https://dsc.gg/softwaredev**, use the **#private-tickets** channel.
+Discord Server: **https://discord.com/invite/ASfVV3gCcM**, use the **#private-tickets** channel.
 
 Include:
 - Description of the vulnerability

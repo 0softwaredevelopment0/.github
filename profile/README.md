@@ -2,7 +2,7 @@
 
 **Development of various software.**
 
-[![Discord](https://img.shields.io/badge/Discord-Join%20Server-blue?style=for-the-badge&logo=discord&logoColor=white)](https://dsc.gg/softwaredev)
+[![Discord](https://img.shields.io/badge/Discord-Join%20Server-blue?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/invite/ASfVV3gCcM)
 [![Website](https://img.shields.io/badge/Website-Click-blue?style=for-the-badge&logo=googlechrome&logoColor=white)](https://rizer001.opik.net/)
 [![License](https://img.shields.io/badge/License-AGPL--3.0-blue?style=for-the-badge)](https://github.com/0softwaredevelopment0/.github/blob/main/LICENSE.md)
 
@@ -51,7 +51,7 @@
 
 ## Community
 
-- **Discord:** [Join our server](https://dsc.gg/softwaredev)
+- **Discord:** [Join our server](https://discord.com/invite/ASfVV3gCcM)
 - **Discussions:** [GitHub Discussions](https://github.com/0softwaredevelopment0/.github/discussions)
 
 ---
